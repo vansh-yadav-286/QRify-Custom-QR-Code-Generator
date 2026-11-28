@@ -11,8 +11,8 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&amp;logo=html5&amp;logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&amp;logo=css&amp;logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&amp;logo=html&amp;logoColor=white" alt="HTML">
+  <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&amp;logo=css&amp;logoColor=white" alt="CSS">
   <img src="https://img.shields.io/badge/JavaScript-211B39?style=flat-square&amp;logo=javascript&amp;logoColor=F7DF1E" alt="Vanilla JavaScript">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0-6740D8?style=flat-square" alt="License — Apache 2.0"></a>
   <a href="https://github.com/vansh-yadav-286/QRify-Custom-QR-Code-Generator"><img src="https://img.shields.io/badge/Source-GitHub-211B39?style=flat-square&amp;logo=github&amp;logoColor=white" alt="View source repository on GitHub"></a>
@@ -73,9 +73,9 @@ The repository currently contains no screenshots or recorded GIF demonstrations.
 
 | Technology | Role in QRify |
 | --- | --- |
-| HTML5 | Semantic sections, forms, color inputs, size selector, and image preview. |
-| CSS3 | Theme variables, Grid, Flexbox, transitions, and responsive media queries. |
-| Vanilla JavaScript | Validation, image events, DOM updates, history controls, and theme handling. |
+| HTML | Semantic sections, forms, color inputs, size selector, and image preview. |
+| CSS | Theme variables, Grid, Flexbox, transitions, and responsive media queries. |
+| JavaScript | Validation, image events, DOM updates, history controls, and theme handling. |
 | localStorage | Browser persistence for generation settings and theme preference. |
 | QRserver image service | Generates QR images requested through an image element's `src` attribute. |
 
