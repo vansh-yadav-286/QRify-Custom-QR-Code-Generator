@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>QR Code Generator</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body id="home">
+  <header><div class="bar">
+    <a class="brand" href="#home"><b class="logo" aria-hidden="true">⊞</b> QRify</a>
+    <nav aria-label="Main navigation"><a href="#home">Home</a><a href="#features">Features</a><a href="#history">History</a><a href="#about">About</a></nav>
+    <button id="theme" aria-label="Dark mode" aria-pressed="false">☾</button>
+  </div></header>
+  <main>
+    <section class="hero"><small>FAST • FREE • SIMPLE</small>
+      <h1>Turn Anything Into a <em>QR Code</em></h1>
+      <p>Make links and text scannable. Choose your colors and create a code in seconds.</p>
+    </section>
+    <div class="studio">
+      <form id="generator" class="card">
+        <h2><span class="icon">☷</span> Code settings</h2>
+        <label for="content">Text or website URL</label>
+        <textarea id="content" maxlength="500" placeholder="https://example.com or enter your text"></textarea>
+        <label for="size">Image size</label>
+        <select id="size"><option value="200">200 × 200 px</option><option selected value="300">300 × 300 px</option><option value="500">500 × 500 px</option></select>
+        <div class="colors"><label>Foreground<span><input id="ink" type="color" value="#211b39"><output for="ink">#211B39</output></span></label>
+        <label>Background<span><input id="paper" type="color" value="#ffffff"><output for="paper">#FFFFFF</output></span></label></div>
+        <div class="actions"><button class="primary">Generate QR Code</button><button type="reset">Reset</button></div>
+        <p class="note">QRserver receives the text you submit to create the image.</p>
+      </form>
+      <section class="card preview"><h2><span class="icon">⌗</span> Code preview</h2>
+        <div class="board"><div id="frame"><div class="placeholder"><strong aria-hidden="true">⌗</strong><b>Your QR code</b><span>Preview appears here</span></div></div></div>
+        <p id="status" role="status">Waiting for your first code</p>
+      </section>
+    </div>
+    <section id="features"><h2>Features</h2><div class="tiles">
+      <article><i>ϟ</i><h3>Instant Generation</h3><p>Turn text or a URL into a scannable image.</p></article>
+      <article><i>◐</i><h3>Customizable QR Codes</h3><p>Match your palette and choose the image size.</p></article>
+      <article><i>◴</i><h3>Generation History</h3><p>Reopen recent codes with their original settings.</p></article>
+      <article><i>▯</i><h3>Mobile Friendly</h3><p>Create codes from your phone, tablet or laptop.</p></article>
+    </div></section>
+    <section id="history" class="card"><div class="heading"><h2>Generation history</h2><button id="clear">Clear History</button></div><div id="entries"></div></section>
+    <footer id="about"><b>About QRify</b><p>A browser-based QR code generator. Your history and theme preference are stored on this device.</p></footer>
+  </main>
+</body></html>
